@@ -1,0 +1,15 @@
+package visionclaw
+
+authors    = "m26steph@uwaterloo.ca"
+brief      = "VisionClaw – formally verified core (Idris 2)"
+version    = 0.1.0
+
+-- No external dependencies beyond base/prelude
+depends    = base
+
+modules    = VisionClaw.Types
+           , VisionClaw.Config
+           , VisionClaw.History
+           , VisionClaw.CircuitBreaker
+           , VisionClaw.Protocol
+           , VisionClaw.Router
